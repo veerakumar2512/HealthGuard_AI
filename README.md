@@ -81,4 +81,4 @@ Receive suggestions for generic medicines and the exact type of specialist you s
 ---
 
 ## 👨‍💻 Developed By
-**Gowtham BK** & **HealthGuard AI Team**
+**veera kumar r** & **HealthGuard AI Team**
